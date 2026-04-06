@@ -5,9 +5,9 @@ Fuzzy Logic + Genetic Algorithm Optimization
 
 ## Team Members
 
-- Muhammad Ghazi Ichsan
-- Ainur Rafiq
-- Miftah Rizallul
+- Muhammad Ghazi Ichsan - 1408100230029
+- Ainur Rafiq - 1408010230009
+- Miftah Rijallul Aziz - 140810230053
 
 ---
 
