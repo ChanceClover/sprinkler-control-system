@@ -145,6 +145,3 @@ The optimization process reduces prediction error by adjusting fuzzy membership 
 - numpy
 - pandas
 - matplotlib
-
-## HOW TO RUN
-python src/main.py
